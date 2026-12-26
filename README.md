@@ -11,7 +11,7 @@ No wearable required. Works with Apple Health / Apple Watch summaries or a 10-se
 Send this to your Grok Bot (your existing bot, or a new one just for Endorphlete):
 
 ```text
-Set up Endorphlete from https://github.com/chantchavez-rgb/endorphlete-bot. Read SETUP-FOR-YOUR-BOT.md in that repo, follow it, then onboard me.
+Set up Endorphlete from https://github.com/endorphlete/endorphlete-bot. Read SETUP-FOR-YOUR-BOT.md in that repo, follow it, then onboard me.
 ```
 
 Your Bot will:
